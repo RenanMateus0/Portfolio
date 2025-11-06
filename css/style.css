@@ -1,0 +1,513 @@
+:root{
+    --main-font: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    --primary-color: #023535;
+    --second-color: #015958;
+    --third-color: #008F8C;
+    --fourth-color: #0CABA8;
+    --fifth-color: #0FC2C0;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/*
+    Navbar do site, com todas as opções de navegação.
+*/
+.navbar {
+/*
+    Caixa principal, posiciona a Div das opções com a Div de Modo Escuro/Claro
+*/
+  background: linear-gradient(180deg, rgba(0,0,0,1) 0%, rgba(0,0,0,0) 100%);
+  width: 100%;
+  height: 4rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  padding: 0 2rem; 
+}
+
+.navbar_options {
+/*
+    Posiociona as opções de navegação
+*/
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 1rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar_options li a {
+/*
+    Estiliza os botões de navegação Sobre Mim, Formação, Portfolio e Contato
+*/
+  font-family: var(--main-font);
+  font-size: 1rem;
+  border: 2px solid white;
+  padding: 8px 12px;
+  border-radius: 10px;
+  color: #ffffff;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+.navbar_options li a:hover {
+  background-color: var(--third-color);
+  border-color: var(--third-color);
+  color: var(--second-color);
+}
+
+.page_mode {
+/*
+    Estiliza o botão de Modo Escuro/Claro
+*/
+  color: white;
+  cursor: pointer;
+  border: 2px solid white;
+  padding: 8px 12px;
+  border-radius: 10px;
+  transition: background-color 0.2s ease;
+}
+
+.page_mode:hover {
+  background-color: var(--third-color);
+  color: var(--second-color);
+}
+
+.secao_inicial{
+/*
+    Seção inicial do site, com o titulo do site e o nome.
+*/
+    background-image: url(../imagens/background.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+.secao_inicial h2{
+    font-size: 4rem;
+    font-family: var(--main-font);
+}
+
+
+
+
+/*
+    Seção Sobre mim, com a apresentação
+*/
+
+.main_box_apresentation{
+    width: 100vw;
+    height: fit-content;
+    background: linear-gradient(to bottom, black, var(--primary-color));
+    padding-top: 6rem;
+}
+
+
+.container_apresentation{
+/*
+    Posiciona Todos os elementos de apresentação e Hobbies no centro da tela
+*/
+    width: 100vw;
+    height: fit-content;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 2rem;
+}
+
+.apresentation_content{
+/*
+    Estilização do conteúdo de apresentação 
+*/
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 10rem;
+}
+.apresentation_content img{
+    width: 20rem;
+    border-radius: 10rem;
+}
+.apresentation_content .about-me{
+    font-size: 1rem;
+    color: white;
+    font-family: var(--main-font);
+    width: 25rem;
+}
+.container_apresentation .content_two{
+    margin-top: 5rem;
+}
+.container_apresentation .content_two img{
+    border-radius: 3rem;
+}
+
+.container_apresentation .content_two .about-me{
+    font-size: 1.5rem;
+}
+
+
+
+
+/*
+    Seção de Formação
+*/
+.main_box_trajetory{
+    background: linear-gradient(to top, black, var(--primary-color));
+    width: 100vw;
+    height: fit-content;
+}
+
+.container_trajetory{
+/*
+    Caixa responsável por Posicionar todos os elementos estruturados no centro da tela
+*/
+    width: 100vw;
+    height: fit-content;
+    padding-bottom: 2rem;
+    color: white;
+    font-family: var(--main-font);
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.content_trajetory{
+
+    margin-top: 4rem;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8rem;
+}
+.container_trajetory label{
+    font-size: 5rem;
+    margin-left: 10px;
+}
+
+.container_trajetory article{
+    width: 23rem;
+    border-bottom: 2px solid white;
+    margin-right: 10px;
+}
+
+
+.content-formation{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding-top: 2rem;
+}
+.content-formation label{
+    font-size: 2rem;    
+}
+.content-formation img{
+    width: 7rem;
+}
+
+
+.content-language{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem;
+}
+
+.content-language label{
+    font-size: 2rem;
+}
+.content-language img{
+    width: 10rem;
+}
+
+
+
+
+/*
+    Seção de Projetos realizados
+*/
+.main_box_projects{
+    background: linear-gradient(to bottom, black, var(--primary-color));
+    width: 100vw;
+    height: fit-content;
+}
+
+.container_projects{
+/*
+    Posicionamento das Div com cada projeto realizado.
+*/
+    width: 100vw;
+    padding-bottom: 2rem;
+    color: white;
+    font-family: var(--main-font);
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 3rem;
+}
+
+.main_projects{
+    margin-top: 3rem;
+    display: flex;
+    justify-content: space-around;
+    gap: 10rem;
+    flex-wrap: wrap;
+}
+
+.each_project a{
+    flex-wrap: wrap;
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    color: white;
+    cursor: pointer;
+    justify-content: space-around;
+    align-items: center;
+    height: 15rem;
+}
+
+.each_project a img{
+    border: 5px solid black;
+    border-radius: 1rem;
+    padding: 1.5rem;
+    transition: background-color 0.2s ease;
+}
+
+.each_project a img:hover{
+    background-color: var(--second-color);
+}
+
+.main_projects .project1 a img{
+    border-left: 10px solid var(--third-color);
+    width: 15rem;
+}
+.main_projects .project2 a img{
+    border-left: 10px solid var(--fourth-color);
+    width: 11rem;
+}
+.main_projects .project3 a img{
+    border-left: 10px solid var(--fifth-color);
+    width: 17rem;
+}
+
+
+
+/*
+    Seção de Contato
+*/
+
+.main_box_contact{
+/*
+    Posicionamento do container no centro da tela.
+*/
+    width: 100vw;
+    background: linear-gradient(to top, black, var(--primary-color));
+    height: fit-content;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container_contact{
+/*
+    Posicionamento dos elementos no centro da tela.
+*/
+    width: fit-content;
+    padding-bottom: 2rem;
+    margin-top: 2rem;
+    color: white;
+    font-family: var(--main-font);
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.content_form{
+/*
+    Div com os elementos de Texto e o Form, relizando o posicionamento entre si
+*/
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15rem;
+}
+.formulario{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+.formulario input{
+    border: 0px;
+    border-radius: 1rem;
+    width: 18rem;
+    height: 2.5rem;
+    padding: 10px;
+}
+
+.formulario textarea{
+    width: 18rem;
+    border: 0px;
+    border-radius: 1rem;
+    padding: 10px;
+}
+
+.formulario input:hover,
+.formulario textarea:hover{
+    border: 3px solid var(--second-color);
+}
+
+.formulario button{
+    background-color: var(--fifth-color);
+    padding: 10px;
+    width: 10rem;
+    border: 0px;
+    border-radius: 1rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+.formulario button:hover{
+    background-color: var(--third-color);
+}
+
+
+
+
+/* 
+    Seção de Responsividade.
+*/
+@media screen and (max-width: 1103px){
+    .apresentation_content{ /* Diminui o gap entre a imagem e o texto na seção Sobre Mim */
+        gap: 4rem;
+    }
+    .main_projects{ /* Diminui o Gap entre os elementos de projetos */
+        gap: 3rem;
+    }
+    .container_apresentation .content_two{  /* Aumenta a padding entre o elemento de cima*/
+        padding-top: 2rem;
+    }
+}
+
+@media screen and (max-width: 904px){
+    /* Seção Formulário*/
+    /* Diminui o font-size e o gap entre os elementos de h1 e form */
+    .content_form h1{
+        font-size: 1.5rem;
+    }
+    .content_form{
+        gap: 2rem;
+    }
+    
+}
+
+@media screen and (max-width: 783px){
+    .container_apresentation .content_two{ /* Na seção Sobre Mim, em Hobbie, Adiciona uma borda no top, para indicar a separação de conteúdo */
+        border-top: 1px solid white;
+    }
+}
+
+@media screen and (max-width: 443px) {
+    .apresentation_content .about-me{
+        width: 20rem;       
+    }
+    .content_trajetory{ /* Ajusta a Data e a descrição em coluna*/
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+    }
+
+}
+
+
+
+/* Toda essa seção é responsável pelo menu para dispositivos móveis */
+@media screen and (max-width: 618px){
+    .content-formation label{    
+        font-size: 1.5rem;
+    }
+    
+    .sideBar{
+        background-color: #015958;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        width: fit-content;
+        height: fit-content;
+        padding: 2rem;
+        gap: 2rem;
+        border-radius: 1rem;
+    }
+    .sideBar .sideBar_options{
+        list-style-type: none;
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+    }
+        
+    .sideBar .sideBar_options li a{
+        padding: 5px;
+        font-size: 1rem;
+        border-radius: 10px;
+        text-decoration: none;
+        color: white;
+        border-bottom: 1px solid black;
+        transition: border 0.2s ease;
+    }
+    .sideBar .sideBar_options li a:hover,
+    .page_mode:hover{
+        color: #0FC2C0;
+        border: 1px solid #0FC2C0;;
+    }
+    .page_mode{
+        color: white;
+        font-size: 1rem;
+        padding: 5px;
+        border-bottom: 1px solid black;
+        border-radius: 10px;
+        transition: border 0.2s ease;
+    }
+    .fixed_sideBar{
+        position: fixed;
+        width: 100vw;
+        height: 4rem;
+        padding: 1rem;
+        gap: 1rem; 
+        display: flex;
+   }
+    .fixed_sideBar img{  
+        width: 3rem;
+        cursor: pointer;
+        filter: invert(1);
+    }
+}
+

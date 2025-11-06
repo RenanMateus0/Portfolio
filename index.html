@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+
+<!-- Menu com as opções de navegação -->
+<header>
+  <nav class="navbar">
+    <ul class="navbar_options">
+      <li><a href="#apresentation">Sobre mim</a></li>
+      <li><a href="#trajetory">Formação</a></li>
+      <li><a href="#projects">Portfolio</a></li>
+      <li><a href="#contact">Contato</a></li>
+    </ul>
+
+    <div onclick="mode()" class="page_mode" id="page_mode">Modo Escuro</div>
+  </nav> <!-- Navbar End -->
+
+  <section class="secao_inicial">
+    <h2>Portfolio</h2>
+    <h1>Renan Mateus</h1>
+  </section>
+</header>
+
+    <section id="apresentation" class="main_box_apresentation"> <!-- box principal para posicionar o conteudo no centro da tela, e adicionar a cor de fundo -->
+        <div class="container_apresentation">   <!-- box que contém os elemento, realiza a estruturação de todos -->
+            <div class="apresentation_content content-one"> <!-- box de conteúdo da apresentação -->
+                <img src="imagens/ImagemPessoal.png">
+                <div class="about-me">
+                    <p>Prazer, me chamo Renan Mateus, tenho 20 anos de idade e sou mais um estudande de tecnologia da informação, buscando em entrar nesse mercado.
+                    </p>
+                    <p>
+                        Busco me aperfeiçoar e utilizar as tecnologias:
+                    </p>
+                    <br>
+                    <ul>
+                        <li>Linguagens de programação - (Java, PHP, Python)</li>
+                        <li>Banco de dados - (MySql, Oracle, PostgreSQL)</li>
+                        <li>Armazenamento em Nuvem - (AWS, Google Cloud)</li>
+                    </ul>
+                </div> <!-- about-me end -->
+            </div> <!-- apresentation_content-one end -->
+            
+            <div class="apresentation_content content_two"> <!-- box de conteúdo de hobbies -->
+                <div class="about-me">
+                    <p>Como hobbie, utilizo meu tempo para ler livros, e continuar estudando.</p>
+                </div>
+                <img src="imagens/bookCollections.jpg">
+            </div> <!-- apresentation_content-two end -->
+        </div> <!-- container-apresentation end -->
+    </section>
+
+    <section id="trajetory" class="main_box_trajetory"> <!-- box principal de formação -->
+        <div class="container_trajetory"> <!-- Estrutura todos elementos no centro da página -->
+            <h1>Trajetória</h1>
+            <div class="content_trajetory"> <!-- Estrutura os elementos de cada Ano e Descrição entre si, com seu gap. -->
+                <label>2021</label>
+                <article class="article_content">
+                    <p>Me matriculei em uma escola de ensino médio e técnico, na Etec de Monte Mor.</p>
+                    <p>Me formei técnico em informática para internet, trabalhei utilizando HTML, Css, Php, Mysql, Pacote Office, e desenvolvimento de aplicativos usando Kodular.</p>
+                    <p>Além de ter estudado redes de computadores.</p>
+                </article>
+            </div> <!-- content_trajetory end -->
+           
+            <div class="content_trajetory">
+                <label>2023</label>
+                <article class="article_content">
+                    <p>Me formei em Técnico em Informática para Internet, sendo minha formação mais recente.</p>
+                    <p>Desenvolvi meu TCC em grupo, sendo um WebSite que ensina investimentos financeiros para jovens e adolecentes.</p>
+                </article>                
+            </div> <!-- content_trajetory end -->
+            <div class="content_trajetory">
+                <label>2024</label>
+                 <article class="article_content">
+                    <p>Utilizei ano de 2024 para estudar por conta própria, e me dediquei no estudo do inglês, atingindo um nível intermediário.</p>
+                </article>
+            </div> <!-- content_trajetory end -->
+            <div class="content_trajetory">
+                <label>2025</label>
+                <article class="article_content">
+                    <p>Ingressei na faculdade pela Uninter, cursando Tecnologo em Banco de Dados.</p>
+                    <p>Previsão de Termino do curso: Outubro de 2027.</p>
+                </article>
+            </div><!-- content_trajetory end -->
+            <div class="content-formation"> 
+                <h1>Ultima formação</h1>
+                <label>Técnico em Informática para Internet</label>
+                <img src="imagens/diploma.png">
+            </div> <!-- content_formation end -->
+            <div class="content-language">
+                <h1>Idiomas</h1>
+                <label>Inglês - B1</label>
+                <img src="imagens/british.png">
+            </div> <!-- content-language end -->
+        </div>
+    </section>
+
+
+    <section id="projects" class="main_box_projects"> <!-- Box principal de projetos -->
+        <div class="container_projects">
+            <h1>Projetos realizados</h1>
+            <div class="main_projects">
+                <div class="each_project project1">
+                    <a href="https://renanmateus0.github.io/ForzaGame/" target="_blank">
+                        <label>Remake site forza</label>
+                        <img src="imagens/forza_logo.svg">
+                    </a>
+                </div> <!--Each project end-->
+
+                <div class="each_project project2">
+                    <a href="https://renanmateus0.github.io/SpotifyRemake/">
+                        <label>Remake site Spotify</label>
+                        <img src="imagens/Spotify_Primary_Logo_RGB_Green.png" target="_blank">
+                    </a>
+                </div> <!--Each project end-->
+
+                <div class="each_project project3">
+                    <a href="https://renanmateus0.github.io/ClimaCidades/">
+                        <label>Clima de Localidades</label>
+                        <img src="imagens/Clima.png" target="_blank">
+                    </a>
+                </div> <!--Each project end-->
+            </div><!--Main projects end-->
+        </div>
+    </section>
+
+    <section id="contact" class="main_box_contact"> <!-- Box principal de Contato -->
+        <div class="container_contact"> <!-- Centraliza todos elementos no centro de tela -->
+            <div class="content_form"> <!-- Realiza a estruturação entre os elementos de h1 e formulário -->
+                <h1>Entre em contato comigo</h1>
+                <form action="#" method="post" class="formulario">
+                    <input type="text" id="nome" name="name" placeholder="Nome">
+                    <input type="email" id="email" name="email" placeholder="E-mail">
+                    <textarea id="mensagem" name="mensagem" rows="5" placeholder="Mensagem"></textarea>
+
+                    <button type="button" onclick="validacao()" id="botao" href="#contact">Enviar</button>
+                </form>
+            </div> <!-- content_form end -->
+        </div> <!-- container_form end -->
+    </section> 
+
+<script src="javascript/script.js"></script> <!-- Script Modo escuro/Claro -->
+<script src="javascript/verifForm.js"></script> <!-- Script do Formulário de contato -->
+<script src="javascript/navbar.js"></script> <!-- Script do Menu -->
+</body>
+</html>
